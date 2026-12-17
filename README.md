@@ -8,6 +8,11 @@ The goal was to determine if changes in precipitation types are consistent in Io
 
 ## Data Sources
 Hourly observations were obtained from Automated Surface Observing Systems (ASOS) stations through the Iowa Environmental Mesonet(IEM). Previously cleaned and organized data from my senior thesis project was than used. Station coordinates were also obtained from the IEM. 
+Due to the size of the hourly station datasets, the cleaned station data are provided through CyBox rather than GitHub.
+
+CyBox Link: https://iastate.box.com/s/t0ype9cj6d2lnrw8asnvyd18r65uxkka
+
+Download the station data and place the 22 CSV files in a folder named `station_data` within the main project folder before running the Python scripts.
 
 ## Required Software and Python Modules
 Software- Python 3.9.16, ArcGIS Pro, Spatial Analyst extension for ArcGIS Pro
@@ -61,6 +66,8 @@ IEM ASOS Data: https://mesonet.agron.iastate.edu/request/download.phtml
 The cleaned hourly station data used in this project are provided in the 'station_data' folder. These files were previously cleaned as part of my senior thesis research.
 Station latitude and longitude coordinates are automatically downloaded from the IEM when running `cs_GIS_script.py`
 
+CyBox Link: https://iastate.box.com/s/t0ype9cj6d2lnrw8asnvyd18r65uxkka
+Download the station data and place the 22 CSV files in a folder named `station_data` within the main project folder before running the Python scripts.
 
 ## AI Disclosure
 I used AI to trouble shoot some errors as I wrote my scripts. This helped me figure out what needed to be added to stuff we learned in classs. I used it to help download the coordinates from the IEM, and than also how convert my MATLAB files into CSVs to use. I did also ask what my options for plotting the data on a map were to try to get the best result. I did also have do a statistical test, which I used AI to look up how to do that on python.
